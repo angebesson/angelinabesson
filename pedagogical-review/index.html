@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Pedagogical review of an AI-generated sequence · Angelina Besson</title>
+<title>A classroom sequence made with AI · Angelina Besson</title>
 <style>
   :root { --ink:#1c1c1c; --muted:#555; --accent:#7a5a8a; --line:#e4dde8; --bg:#fbf9fc; }
   * { box-sizing: border-box; }
@@ -37,13 +37,13 @@
 <body>
 <main>
 
-<h1>Pedagogical review of an AI-generated sequence</h1>
+<h1>A classroom sequence made with AI</h1>
 <p class="sub">A work sample by Angelina Besson. 3rd grade (age 8-9), level A2, English with a neutral Latin American Spanish version.</p>
 <div class="note">
-  <strong>What this is.</strong> A small example of how I work with AI tools. I asked an AI assistant (Claude) for a first draft of a 3rd grade, A2 sequence, then reviewed it for level, coherence, exercises and dialect. Below you see the reviewed sequence, the checks I use, and the kind of note I would leave for a tech team. I don't know how you work yet, and learning that comes first.
+  <strong>What this is.</strong> A small example of how I work with AI tools. I asked an AI assistant (Claude) for a first draft of a 3rd grade, A2 sequence, then reviewed it for level, coherence, exercises and dialect. Below you see the sequence, a real example of how I test and rearrange in class, and the questions I would ask a tech team. I don't know how you work yet, and learning that comes first.
 </div>
 
-<h2>1. Reviewed sequence</h2>
+<h2>1. The sequence</h2>
 <p><strong>Objective (observable):</strong> by the end, students can name three sounds, say whether a beat is <em>fast</em> or <em>slow</em>, and choose a level to play it with body percussion: legs on the beat, two claps for each beat, or both together with the sound words.<br>
 <span class="meta">Vocabulary: sound, hear, listen, clap, drum, beat, fast, slow, quiet.</span></p>
 
@@ -130,44 +130,25 @@
 <p><strong>What I changed.</strong> I had planned the song only as a trigger. The children engaged so much that I built the work around its idea of levels. I added body percussion (legs and palms) to make different moments, and later replaced the body sounds with instrument timbres: wood, metal and drum.</p>
 <p><strong>What this means for the job.</strong> A draft cannot know what children will engage with. That is why a teacher reviews it, and why I would send what I see in class back to whoever writes the prompts.</p>
 
-<h2>3. The checks I use</h2>
-<p class="meta">This is my checklist. The example column comes from the draft at the bottom of this page, which I generated with Claude for this sample. It is not a draft from a real pipeline.</p>
-<table>
-  <thead><tr><th>Check</th><th>In the draft I generated</th><th>What I did</th></tr></thead>
-  <tbody>
-    <tr><td><strong>Level (A2, age 8-9)</strong></td><td>7 sentences, 13 words on average, up to 18. Words like <em>mysterious, rhythmic, echoed, neighborhood</em>.</td><td>15 short sentences, 4 words on average, 7 at most. Common, repeated words.</td></tr>
-    <tr><td><strong>One idea, one word</strong></td><td>The same idea appears as <em>rhythm, tapping, beat, echoed</em>.</td><td>One word, <em>beat</em> (<em>pulso</em> in Spanish), repeated on purpose.</td></tr>
-    <tr><td><strong>Can the exercise be answered from the text?</strong></td><td>"Why did Max put on his sneakers?" has no answer in the story. "Draw the vibrations" brings in a concept the story never teaches.</td><td>Every item can be answered from a sentence in the story.</td></tr>
-    <tr><td><strong>Progression</strong></td><td>All three exercises were reading questions.</td><td>Recognize, then understand, then produce (say and clap).</td></tr>
-    <tr><td><strong>Levels (differentiation)</strong></td><td>One task for every child, so some are bored and others are lost.</td><td>Three levels the child chooses and then moves up: pulse (legs), subdivision (claps), both together with words that guide the rhythm. The story models them: a slow drum and a fast bird.</td></tr>
-    <tr><td><strong>Objective</strong></td><td>None stated.</td><td>One observable objective: name, compare, clap.</td></tr>
-    <tr><td><strong>Dialect and culture</strong></td><td>US-specific words (<em>sneakers, backyard</em>) that need a different Spanish word in Mexico (<em>tenis, patio</em>).</td><td>Region-neutral vocabulary, so the Spanish version needs no adaptation.</td></tr>
-    <tr><td><strong>Ending</strong></td><td>A moral line: "Sound is everywhere if you listen carefully."</td><td>Ends with an event the child can check: the bird is back.</td></tr>
-  </tbody>
-</table>
+<h2>3. How I check</h2>
+<p>Real problems show up in real life, with the children, not at a desk. So my main check is the classroom: I try the material with the group, watch what they do, and rearrange it. Section 2 is a real example: a song planned as a trigger became the base of the whole work because of what the children did.</p>
+<p><strong>This story has not been tried with children yet.</strong> The first thing I would do is test it. What I would watch for:</p>
+<ul>
+  <li>Can the children follow the story at A2, or do some words stop them?</li>
+  <li>Do they choose their own level, and do they move up?</li>
+  <li>Is Level 3 (legs and claps together, with words) too much at once?</li>
+  <li>Do the sound words help the rhythm, or distract from it?</li>
+</ul>
+<p>What happens in class decides what I change.</p>
 
-<h2>4. Note to the tech team</h2>
-<p class="meta">I don't know your pipeline yet, and the first thing I would do is learn it. These are checks I would ask about, in order of impact, in case you don't have them already.</p>
+<h2>4. Questions for the tech team</h2>
+<p class="meta">I don't know your pipeline yet, and the first thing I would do is learn it. These are things I would ask.</p>
 <ol>
-  <li><strong>Make the level measurable.</strong> Give the model a limit (for example, maximum 8 words per sentence at A2) and an allowed word list, then check the output automatically before a person reads it.</li>
-  <li><strong>One concept, one word.</strong> Pass a short glossary with each sequence so the model does not rotate synonyms.</li>
-  <li><strong>Traceability.</strong> Each exercise item should point to the sentence that answers it. If it can't, reject the item.</li>
-  <li><strong>Label the exercise type</strong> (recognize, understand, produce) and require one objective per sequence.</li>
-  <li><strong>Flag variant words</strong> between US English and Mexican Spanish so the version for each audience is checked, not just translated.</li>
-  <li><strong>Close the loop with the classroom.</strong> Collect what teachers see when children use a sequence (what they chose, where they got stuck) and use it to change the prompts.</li>
+  <li>How do teachers or children test a sequence today, and how does what they see reach the prompts?</li>
+  <li>How is the level controlled (for example, sentence length and a word list), and is it checked before a person reads it?</li>
+  <li>How is each exercise item checked against the text it comes from?</li>
+  <li>How are the US English and the Mexican Spanish versions checked, not only translated?</li>
 </ol>
-<p><strong>How I would measure it:</strong> the share of AI drafts that pass my review on the first round, and the time per sequence. If the share goes up after a prompt change, the change worked.</p>
-
-<h2>5. The draft I generated, unedited</h2>
-<details>
-  <summary>Show the draft and its exercises</summary>
-  <p class="draft"><strong>Max and the Mysterious Sounds.</strong> One sunny morning, Max woke up and heard a strange sound outside his window. It was a rhythmic tapping that seemed to be coming from the old oak tree. "What could it be?" he wondered, putting on his sneakers. In the backyard, he discovered a woodpecker hammering on the trunk. Max clapped his hands to copy the rhythm, and soon his sister Lucy joined in with her drum. Together they created a beautiful beat that echoed through the neighborhood. "Sound is everywhere if you listen carefully," said Max with a smile.</p>
-  <ol class="draft">
-    <li>Why did Max put on his sneakers?</li>
-    <li>What animal was making the tapping sound?</li>
-    <li>Draw the vibrations of the woodpecker's sound.</li>
-  </ol>
-</details>
 
 <footer>
   Sample made by Angelina Besson with an AI assistant (Claude), reviewed and edited by me.
